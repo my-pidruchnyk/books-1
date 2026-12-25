@@ -1,0 +1,1803 @@
+{
+ "_meta": {
+  "generator": "Claude у локальній сесії (текст сторінок)",
+  "prompt_version": 4,
+  "generated": "2026-12-25",
+  "text_sha256": "975d5e22312b51103c10e188391c5a9b91c47825a4733e930d8cb88fa16fd146"
+ },
+ "pages": {
+  "1": {
+   "kind": "cover",
+   "title": "English. 1 клас. Обкладинка",
+   "points": []
+  },
+  "2": {
+   "kind": "image",
+   "title": "Кольори та числа (форзац)",
+   "points": []
+  },
+  "3": {
+   "kind": "intro",
+   "title": "Титульна сторінка",
+   "points": []
+  },
+  "4": {
+   "kind": "intro",
+   "title": "Вихідні дані",
+   "points": []
+  },
+  "5": {
+   "kind": "toc",
+   "title": "Contents. Units 1–2",
+   "points": []
+  },
+  "6": {
+   "kind": "toc",
+   "title": "Contents. Units 3–7",
+   "points": []
+  },
+  "7": {
+   "kind": "toc",
+   "title": "Contents. Unit 8",
+   "points": []
+  },
+  "8": {
+   "kind": "exercises",
+   "title": "Introduction. Знайомство",
+   "points": [],
+   "terms": [
+    {
+     "term": "hi",
+     "def": "привіт"
+    }
+   ]
+  },
+  "9": {
+   "kind": "exercises",
+   "title": "Introduction. Як ми вчимося",
+   "points": [],
+   "terms": [
+    {
+     "term": "listen",
+     "def": "слухай"
+    },
+    {
+     "term": "point",
+     "def": "показуй"
+    },
+    {
+     "term": "say",
+     "def": "скажи"
+    }
+   ]
+  },
+  "10": {
+   "kind": "exercises",
+   "title": "Unit 1. Hello, friends!",
+   "points": [],
+   "terms": [
+    {
+     "term": "hello",
+     "def": "привіт"
+    },
+    {
+     "term": "friend",
+     "def": "друг, подруга"
+    }
+   ],
+   "formulas": [
+    "Hello! I am Sam."
+   ]
+  },
+  "11": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 1. Hello, Sam!",
+   "points": [
+    "Hello і Hi — слова вітання."
+   ],
+   "terms": [
+    {
+     "term": "hello",
+     "def": "привіт"
+    }
+   ]
+  },
+  "12": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 2. I am Nick",
+   "points": [],
+   "terms": [
+    {
+     "term": "I am",
+     "def": "я (є)"
+    }
+   ],
+   "formulas": [
+    "Hello, I am Liz."
+   ]
+  },
+  "13": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 3. Boys and girls",
+   "points": [],
+   "terms": [
+    {
+     "term": "boy",
+     "def": "хлопчик"
+    },
+    {
+     "term": "girl",
+     "def": "дівчинка"
+    }
+   ]
+  },
+  "14": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 4. What is your name?",
+   "points": [],
+   "terms": [
+    {
+     "term": "name",
+     "def": "ім’я"
+    },
+    {
+     "term": "my",
+     "def": "мій, моя"
+    },
+    {
+     "term": "your",
+     "def": "твій, твоя"
+    }
+   ],
+   "formulas": [
+    "My name is Harry."
+   ]
+  },
+  "15": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 4. Імена",
+   "points": [
+    "Імена англійською пишуть з великої букви."
+   ]
+  },
+  "16": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 5. Розмова",
+   "points": [
+    "Знайомлячись, кажуть своє ім’я."
+   ],
+   "formulas": [
+    "What is your name?"
+   ]
+  },
+  "17": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 6. How are you?",
+   "points": [],
+   "terms": [
+    {
+     "term": "fine",
+     "def": "добре"
+    },
+    {
+     "term": "nice to meet you",
+     "def": "приємно познайомитися"
+    }
+   ],
+   "formulas": [
+    "How are you? I’m fine."
+   ]
+  },
+  "18": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 7. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "story",
+     "def": "історія"
+    }
+   ]
+  },
+  "19": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 7. Goodbye!",
+   "points": [],
+   "terms": [
+    {
+     "term": "goodbye",
+     "def": "до побачення"
+    },
+    {
+     "term": "thank you",
+     "def": "дякую"
+    }
+   ]
+  },
+  "20": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 8. Revision",
+   "points": [
+    "Повторюємо вітання."
+   ]
+  },
+  "21": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 8. Лялька на паличці",
+   "points": [
+    "Питаємо про ім’я словами What’s your name?"
+   ]
+  },
+  "22": {
+   "kind": "exercises",
+   "title": "Unit 2. My school",
+   "points": [],
+   "terms": [
+    {
+     "term": "book",
+     "def": "книжка"
+    },
+    {
+     "term": "bag",
+     "def": "сумка, портфель"
+    },
+    {
+     "term": "pen",
+     "def": "ручка"
+    },
+    {
+     "term": "pencil",
+     "def": "олівець"
+    }
+   ]
+  },
+  "23": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 1. Шкільні речі",
+   "points": [],
+   "terms": [
+    {
+     "term": "school",
+     "def": "школа"
+    },
+    {
+     "term": "tree",
+     "def": "дерево"
+    }
+   ]
+  },
+  "24": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 2. It’s a pen",
+   "points": [
+    "Один предмет — перед ним a."
+   ],
+   "terms": [
+    {
+     "term": "it is",
+     "def": "це"
+    }
+   ],
+   "formulas": [
+    "It’s a book."
+   ]
+  },
+  "25": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 3. Літери Aa, Bb",
+   "points": [],
+   "terms": [
+    {
+     "term": "ant",
+     "def": "мураха"
+    },
+    {
+     "term": "apple",
+     "def": "яблуко"
+    },
+    {
+     "term": "ball",
+     "def": "м’яч"
+    },
+    {
+     "term": "bird",
+     "def": "пташка"
+    }
+   ]
+  },
+  "26": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 4. Мої речі",
+   "points": [
+    "It’s = It is."
+   ],
+   "formulas": [
+    "It’s a bag."
+   ]
+  },
+  "27": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 5. Літери Cc, Dd",
+   "points": [],
+   "terms": [
+    {
+     "term": "cat",
+     "def": "кіт"
+    },
+    {
+     "term": "car",
+     "def": "машина"
+    },
+    {
+     "term": "dog",
+     "def": "собака"
+    },
+    {
+     "term": "duck",
+     "def": "качка"
+    }
+   ]
+  },
+  "28": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 6. Is it a pen?",
+   "points": [],
+   "terms": [
+    {
+     "term": "yes",
+     "def": "так"
+    },
+    {
+     "term": "no",
+     "def": "ні"
+    },
+    {
+     "term": "chair",
+     "def": "стілець"
+    }
+   ],
+   "formulas": [
+    "Is it a pen? Yes, it is."
+   ]
+  },
+  "29": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 7. What is it?",
+   "points": [],
+   "terms": [
+    {
+     "term": "what",
+     "def": "що"
+    }
+   ],
+   "formulas": [
+    "Is it a book? No, it isn’t."
+   ]
+  },
+  "30": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 8. Числа 1–5",
+   "points": [],
+   "terms": [
+    {
+     "term": "one",
+     "def": "один"
+    },
+    {
+     "term": "two",
+     "def": "два"
+    },
+    {
+     "term": "three",
+     "def": "три"
+    },
+    {
+     "term": "four",
+     "def": "чотири"
+    },
+    {
+     "term": "five",
+     "def": "п’ять"
+    }
+   ]
+  },
+  "31": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 9. Рухи",
+   "points": [],
+   "terms": [
+    {
+     "term": "stand up",
+     "def": "встань"
+    },
+    {
+     "term": "sit down",
+     "def": "сядь"
+    },
+    {
+     "term": "clap",
+     "def": "плескай"
+    }
+   ]
+  },
+  "32": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 10. Good morning!",
+   "points": [
+    "Good morning кажуть уранці."
+   ],
+   "terms": [
+    {
+     "term": "good morning",
+     "def": "доброго ранку"
+    }
+   ]
+  },
+  "33": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 10. Гра",
+   "points": [],
+   "terms": [
+    {
+     "term": "start",
+     "def": "початок, старт"
+    }
+   ]
+  },
+  "34": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 11. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "take",
+     "def": "візьми"
+    }
+   ],
+   "formulas": [
+    "Take a pencil."
+   ]
+  },
+  "35": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 11. Пісенька",
+   "points": [],
+   "terms": [
+    {
+     "term": "stand up",
+     "def": "встань"
+    },
+    {
+     "term": "sit down",
+     "def": "сядь"
+    }
+   ]
+  },
+  "36": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 12. Revision",
+   "points": [
+    "Повторюємо числа та шкільні речі."
+   ]
+  },
+  "37": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 12. Дзиґа",
+   "points": [
+    "Дзиґою визначають, скільки кроків зробити у грі."
+   ]
+  },
+  "38": {
+   "kind": "exercises",
+   "title": "Unit 3. Family and friends",
+   "points": [],
+   "terms": [
+    {
+     "term": "family",
+     "def": "сім’я"
+    },
+    {
+     "term": "this is",
+     "def": "це"
+    }
+   ],
+   "formulas": [
+    "This is my mother."
+   ]
+  },
+  "39": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 2. My friend",
+   "points": [],
+   "terms": [
+    {
+     "term": "friend",
+     "def": "друг, подруга"
+    }
+   ],
+   "formulas": [
+    "This is my friend Max."
+   ]
+  },
+  "40": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 3. Літери Ee, Ff",
+   "points": [],
+   "terms": [
+    {
+     "term": "elephant",
+     "def": "слон"
+    },
+    {
+     "term": "fox",
+     "def": "лисиця"
+    },
+    {
+     "term": "fish",
+     "def": "риба"
+    }
+   ]
+  },
+  "41": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 4. Who is this?",
+   "points": [],
+   "terms": [
+    {
+     "term": "who",
+     "def": "хто"
+    },
+    {
+     "term": "mother",
+     "def": "мама"
+    },
+    {
+     "term": "father",
+     "def": "тато"
+    }
+   ],
+   "formulas": [
+    "Who is this? This is my father."
+   ]
+  },
+  "42": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 5. Літери Gg, Hh",
+   "points": [],
+   "terms": [
+    {
+     "term": "goose",
+     "def": "гуска"
+    },
+    {
+     "term": "green",
+     "def": "зелений"
+    },
+    {
+     "term": "horse",
+     "def": "кінь"
+    },
+    {
+     "term": "hen",
+     "def": "курка"
+    }
+   ]
+  },
+  "43": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 6. Моя родина",
+   "points": [],
+   "terms": [
+    {
+     "term": "grandmother",
+     "def": "бабуся"
+    },
+    {
+     "term": "grandfather",
+     "def": "дідусь"
+    },
+    {
+     "term": "uncle",
+     "def": "дядько"
+    }
+   ]
+  },
+  "44": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 6. Розповідь про сім’ю",
+   "points": [
+    "Granny — ніжно про бабусю."
+   ],
+   "formulas": [
+    "This is my family."
+   ]
+  },
+  "45": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 7. He and she",
+   "points": [
+    "He — про хлопчика, she — про дівчинку."
+   ],
+   "terms": [
+    {
+     "term": "he",
+     "def": "він"
+    },
+    {
+     "term": "she",
+     "def": "вона"
+    }
+   ],
+   "formulas": [
+    "She is a girl."
+   ]
+  },
+  "46": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 7. Знайомимо друзів",
+   "points": [],
+   "terms": [
+    {
+     "term": "meet",
+     "def": "познайомся"
+    }
+   ],
+   "formulas": [
+    "He is my friend."
+   ]
+  },
+  "47": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 8. Літери Ii, Jj",
+   "points": [],
+   "terms": [
+    {
+     "term": "iguana",
+     "def": "ігуана"
+    },
+    {
+     "term": "jaguar",
+     "def": "ягуар"
+    }
+   ]
+  },
+  "48": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 9. Is this Nick?",
+   "points": [
+    "Yes, he is. — Так. No, he isn’t. — Ні."
+   ],
+   "formulas": [
+    "Is this Ann? Yes, she is."
+   ]
+  },
+  "49": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 10. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "brother",
+     "def": "брат"
+    },
+    {
+     "term": "sister",
+     "def": "сестра"
+    }
+   ],
+   "formulas": [
+    "This is my brother Jim."
+   ]
+  },
+  "50": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 10. I love them",
+   "points": [],
+   "terms": [
+    {
+     "term": "love",
+     "def": "любити"
+    }
+   ],
+   "formulas": [
+    "I love my mother."
+   ]
+  },
+  "51": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 11. Revision",
+   "points": [
+    "Повторюємо слова про сім’ю."
+   ]
+  },
+  "52": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 11. Сімейне дерево",
+   "points": [
+    "На сімейному дереві видно всю родину."
+   ],
+   "formulas": [
+    "Is this Jane? No, she isn’t."
+   ]
+  },
+  "53": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 11. Повторюємо літери",
+   "points": [
+    "Кожна літера буває велика й мала."
+   ],
+   "formulas": [
+    "Ee, Ff, Gg, Hh, Ii, Jj"
+   ]
+  },
+  "54": {
+   "kind": "exercises",
+   "title": "Unit 4. My toys",
+   "points": [],
+   "terms": [
+    {
+     "term": "toy",
+     "def": "іграшка"
+    },
+    {
+     "term": "ball",
+     "def": "м’яч"
+    },
+    {
+     "term": "doll",
+     "def": "лялька"
+    },
+    {
+     "term": "train",
+     "def": "поїзд"
+    }
+   ]
+  },
+  "55": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 1. Чудові іграшки",
+   "points": [],
+   "terms": [
+    {
+     "term": "bell",
+     "def": "дзвіночок"
+    },
+    {
+     "term": "plane",
+     "def": "літак"
+    },
+    {
+     "term": "beautiful",
+     "def": "гарний"
+    }
+   ]
+  },
+  "56": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 2. What is this?",
+   "points": [],
+   "terms": [
+    {
+     "term": "what",
+     "def": "що"
+    },
+    {
+     "term": "this",
+     "def": "це"
+    }
+   ],
+   "formulas": [
+    "What is this? It is a ball."
+   ]
+  },
+  "57": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 3. Літери Kk, Ll",
+   "points": [],
+   "terms": [
+    {
+     "term": "kangaroo",
+     "def": "кенгуру"
+    },
+    {
+     "term": "kite",
+     "def": "повітряний змій"
+    },
+    {
+     "term": "lion",
+     "def": "лев"
+    }
+   ]
+  },
+  "58": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 4. Кольори іграшок",
+   "points": [],
+   "terms": [
+    {
+     "term": "pink",
+     "def": "рожевий"
+    },
+    {
+     "term": "orange",
+     "def": "помаранчевий"
+    },
+    {
+     "term": "her",
+     "def": "її"
+    }
+   ],
+   "formulas": [
+    "Her doll is pink."
+   ]
+  },
+  "59": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 5. Літери Mm, Nn",
+   "points": [],
+   "terms": [
+    {
+     "term": "monkey",
+     "def": "мавпа"
+    },
+    {
+     "term": "mouse",
+     "def": "миша"
+    },
+    {
+     "term": "nine",
+     "def": "дев’ять"
+    },
+    {
+     "term": "nice",
+     "def": "гарний"
+    }
+   ]
+  },
+  "60": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 6. Різдво",
+   "points": [],
+   "terms": [
+    {
+     "term": "Christmas",
+     "def": "Різдво"
+    },
+    {
+     "term": "card",
+     "def": "листівка"
+    }
+   ]
+  },
+  "61": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 7. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "box",
+     "def": "коробка"
+    },
+    {
+     "term": "car",
+     "def": "машина"
+    }
+   ],
+   "formulas": [
+    "It’s my plane."
+   ]
+  },
+  "62": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 7. Римівка про іграшки",
+   "points": [],
+   "terms": [
+    {
+     "term": "bike",
+     "def": "велосипед"
+    },
+    {
+     "term": "train",
+     "def": "поїзд"
+    }
+   ]
+  },
+  "63": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 8. Revision",
+   "points": [],
+   "terms": [
+    {
+     "term": "has got",
+     "def": "має"
+    }
+   ],
+   "formulas": [
+    "Ann has got a doll."
+   ]
+  },
+  "64": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 8. Який колір?",
+   "points": [],
+   "terms": [
+    {
+     "term": "black",
+     "def": "чорний"
+    },
+    {
+     "term": "white",
+     "def": "білий"
+    }
+   ],
+   "formulas": [
+    "It is a train. It is black."
+   ]
+  },
+  "65": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 8. Настільна гра",
+   "points": [
+    "У грі ходять по черзі."
+   ]
+  },
+  "66": {
+   "kind": "exercises",
+   "title": "Unit 5. My pets",
+   "points": [],
+   "terms": [
+    {
+     "term": "pet",
+     "def": "домашній улюбленець"
+    },
+    {
+     "term": "parrot",
+     "def": "папуга"
+    },
+    {
+     "term": "rabbit",
+     "def": "кролик"
+    },
+    {
+     "term": "hamster",
+     "def": "хом’як"
+    }
+   ]
+  },
+  "67": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 1. Книжечка про улюбленців",
+   "points": [],
+   "terms": [
+    {
+     "term": "pet",
+     "def": "домашній улюбленець"
+    },
+    {
+     "term": "dog",
+     "def": "собака"
+    }
+   ]
+  },
+  "68": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 2. Is it a cat?",
+   "points": [],
+   "terms": [
+    {
+     "term": "pig",
+     "def": "свинка"
+    },
+    {
+     "term": "turtle",
+     "def": "черепаха"
+    },
+    {
+     "term": "bird",
+     "def": "пташка"
+    }
+   ],
+   "formulas": [
+    "Is it a cat? Yes, it is!"
+   ]
+  },
+  "69": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 3. Хто це?",
+   "points": [],
+   "terms": [
+    {
+     "term": "fish",
+     "def": "рибка"
+    },
+    {
+     "term": "mouse",
+     "def": "миша"
+    }
+   ],
+   "formulas": [
+    "What is this? It’s a dog."
+   ]
+  },
+  "70": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 4. Літери Oo, Pp",
+   "points": [],
+   "terms": [
+    {
+     "term": "octopus",
+     "def": "восьминіг"
+    },
+    {
+     "term": "parrot",
+     "def": "папуга"
+    },
+    {
+     "term": "pig",
+     "def": "свинка"
+    }
+   ]
+  },
+  "71": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 5. Кольори",
+   "points": [],
+   "terms": [
+    {
+     "term": "red",
+     "def": "червоний"
+    },
+    {
+     "term": "blue",
+     "def": "синій"
+    },
+    {
+     "term": "yellow",
+     "def": "жовтий"
+    },
+    {
+     "term": "green",
+     "def": "зелений"
+    }
+   ]
+  },
+  "72": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 6. Літери Qq, Rr",
+   "points": [],
+   "terms": [
+    {
+     "term": "queen",
+     "def": "королева"
+    },
+    {
+     "term": "rabbit",
+     "def": "кролик"
+    },
+    {
+     "term": "red",
+     "def": "червоний"
+    }
+   ]
+  },
+  "73": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 6. I have got a pet",
+   "points": [
+    "Про себе: I have got. Про іншого: has got."
+   ],
+   "terms": [
+    {
+     "term": "I have got",
+     "def": "я маю"
+    },
+    {
+     "term": "grey",
+     "def": "сірий"
+    }
+   ],
+   "formulas": [
+    "I have got a cat."
+   ]
+  },
+  "74": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 7. Тварини на фермі",
+   "points": [],
+   "terms": [
+    {
+     "term": "animal",
+     "def": "тварина"
+    },
+    {
+     "term": "big",
+     "def": "великий"
+    },
+    {
+     "term": "small",
+     "def": "маленький"
+    },
+    {
+     "term": "cow",
+     "def": "корова"
+    }
+   ]
+  },
+  "75": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 7. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "horse",
+     "def": "кінь"
+    },
+    {
+     "term": "hen",
+     "def": "курка"
+    },
+    {
+     "term": "duck",
+     "def": "качка"
+    }
+   ]
+  },
+  "76": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 8. Revision",
+   "points": [
+    "Повторюємо назви тварин."
+   ]
+  },
+  "77": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 8. Перша літера",
+   "points": [
+    "Слово queen починається з літери Q."
+   ],
+   "formulas": [
+    "dog — D, cat — C"
+   ]
+  },
+  "78": {
+   "kind": "exercises",
+   "title": "Unit 6. Happy birthday!",
+   "points": [],
+   "terms": [
+    {
+     "term": "birthday",
+     "def": "день народження"
+    },
+    {
+     "term": "present",
+     "def": "подарунок"
+    },
+    {
+     "term": "balloon",
+     "def": "повітряна кулька"
+    }
+   ]
+  },
+  "79": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 1. Свято",
+   "points": [],
+   "terms": [
+    {
+     "term": "cake",
+     "def": "торт"
+    },
+    {
+     "term": "candle",
+     "def": "свічка"
+    },
+    {
+     "term": "star",
+     "def": "зірка"
+    }
+   ],
+   "formulas": [
+    "Happy birthday!"
+   ]
+  },
+  "80": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 2. У небі",
+   "points": [],
+   "terms": [
+    {
+     "term": "sky",
+     "def": "небо"
+    },
+    {
+     "term": "star",
+     "def": "зірка"
+    },
+    {
+     "term": "six",
+     "def": "шість"
+    }
+   ]
+  },
+  "81": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 3. Літери Ss, Tt",
+   "points": [],
+   "terms": [
+    {
+     "term": "snake",
+     "def": "змія"
+    },
+    {
+     "term": "turtle",
+     "def": "черепаха"
+    },
+    {
+     "term": "ten",
+     "def": "десять"
+    },
+    {
+     "term": "table",
+     "def": "стіл"
+    }
+   ]
+  },
+  "82": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 4. How old are you?",
+   "points": [],
+   "terms": [
+    {
+     "term": "six",
+     "def": "шість"
+    },
+    {
+     "term": "seven",
+     "def": "сім"
+    }
+   ],
+   "formulas": [
+    "How old are you? I’m six."
+   ]
+  },
+  "83": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 5. Літери Uu, Vv",
+   "points": [],
+   "terms": [
+    {
+     "term": "umbrella",
+     "def": "парасолька"
+    },
+    {
+     "term": "uncle",
+     "def": "дядько"
+    },
+    {
+     "term": "violet",
+     "def": "фіалка"
+    }
+   ]
+  },
+  "84": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 6. Подарунок",
+   "points": [
+    "За подарунок дякують."
+   ],
+   "terms": [
+    {
+     "term": "bike",
+     "def": "велосипед"
+    },
+    {
+     "term": "thank you",
+     "def": "дякую"
+    }
+   ]
+  },
+  "85": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 7. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "present",
+     "def": "подарунок"
+    }
+   ]
+  },
+  "86": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 8. Revision",
+   "points": [
+    "Повторюємо літери та слова про свято."
+   ]
+  },
+  "87": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 8. Числа 1–10",
+   "points": [],
+   "terms": [
+    {
+     "term": "eight",
+     "def": "вісім"
+    },
+    {
+     "term": "nine",
+     "def": "дев’ять"
+    },
+    {
+     "term": "ten",
+     "def": "десять"
+    }
+   ]
+  },
+  "88": {
+   "kind": "exercises",
+   "title": "Unit 7. My food",
+   "points": [],
+   "terms": [
+    {
+     "term": "food",
+     "def": "їжа"
+    },
+    {
+     "term": "pizza",
+     "def": "піца"
+    },
+    {
+     "term": "juice",
+     "def": "сік"
+    },
+    {
+     "term": "pudding",
+     "def": "пудинг"
+    }
+   ]
+  },
+  "89": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 1. За столом",
+   "points": [],
+   "terms": [
+    {
+     "term": "hot dog",
+     "def": "хот-дог"
+    },
+    {
+     "term": "juice",
+     "def": "сік"
+    }
+   ]
+  },
+  "90": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 2. Хто що має",
+   "points": [],
+   "terms": [
+    {
+     "term": "and",
+     "def": "і, та"
+    },
+    {
+     "term": "has got",
+     "def": "має"
+    }
+   ],
+   "formulas": [
+    "Vic has got juice and pizza."
+   ]
+  },
+  "91": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 3. Літери Ww, Xx",
+   "points": [],
+   "terms": [
+    {
+     "term": "wolf",
+     "def": "вовк"
+    },
+    {
+     "term": "ox",
+     "def": "віл"
+    },
+    {
+     "term": "box",
+     "def": "коробка"
+    }
+   ]
+  },
+  "92": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 4. Напої. Меню",
+   "points": [],
+   "terms": [
+    {
+     "term": "tea",
+     "def": "чай"
+    },
+    {
+     "term": "milk",
+     "def": "молоко"
+    },
+    {
+     "term": "water",
+     "def": "вода"
+    },
+    {
+     "term": "coffee",
+     "def": "кава"
+    }
+   ]
+  },
+  "93": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 5. Плескаємо й постукуємо",
+   "points": [],
+   "terms": [
+    {
+     "term": "clap",
+     "def": "плескай"
+    },
+    {
+     "term": "tap",
+     "def": "постукай"
+    },
+    {
+     "term": "spoon",
+     "def": "ложка"
+    }
+   ]
+  },
+  "94": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 6. Літери Yy, Zz",
+   "points": [],
+   "terms": [
+    {
+     "term": "yak",
+     "def": "як (тварина)"
+    },
+    {
+     "term": "yellow",
+     "def": "жовтий"
+    },
+    {
+     "term": "zebra",
+     "def": "зебра"
+    },
+    {
+     "term": "zoo",
+     "def": "зоопарк"
+    }
+   ]
+  },
+  "95": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 7. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "good morning",
+     "def": "доброго ранку"
+    }
+   ]
+  },
+  "96": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 8. Revision",
+   "points": [],
+   "terms": [
+    {
+     "term": "hungry",
+     "def": "голодний"
+    },
+    {
+     "term": "please",
+     "def": "будь ласка"
+    }
+   ],
+   "formulas": [
+    "Toast? Yes, please."
+   ]
+  },
+  "97": {
+   "kind": "exercises",
+   "title": "Unit 7. Lesson 8. Їжа і літери",
+   "points": [
+    "Ввічлива відмова: No, thank you."
+   ]
+  },
+  "98": {
+   "kind": "exercises",
+   "title": "Unit 8. I can play",
+   "points": [],
+   "terms": [
+    {
+     "term": "can",
+     "def": "уміти, могти"
+    },
+    {
+     "term": "play",
+     "def": "гратися"
+    }
+   ],
+   "formulas": [
+    "I can play."
+   ]
+  },
+  "99": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 1. Читаємо слова з a",
+   "points": [],
+   "terms": [
+    {
+     "term": "jam",
+     "def": "джем"
+    },
+    {
+     "term": "ant",
+     "def": "мураха"
+    },
+    {
+     "term": "cat",
+     "def": "кіт"
+    }
+   ],
+   "formulas": [
+    "Pam can …"
+   ]
+  },
+  "100": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 2. I can. I can’t",
+   "points": [],
+   "terms": [
+    {
+     "term": "I can",
+     "def": "я вмію"
+    },
+    {
+     "term": "I can’t",
+     "def": "я не вмію"
+    }
+   ],
+   "formulas": [
+    "I can run."
+   ]
+  },
+  "101": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 3. Can you…?",
+   "points": [],
+   "terms": [
+    {
+     "term": "run",
+     "def": "бігати"
+    },
+    {
+     "term": "fun",
+     "def": "весело"
+    }
+   ],
+   "formulas": [
+    "Can you run? Yes, I can."
+   ]
+  },
+  "102": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 4. Читаємо слова з o",
+   "points": [],
+   "terms": [
+    {
+     "term": "jump",
+     "def": "стрибати"
+    },
+    {
+     "term": "dog",
+     "def": "собака"
+    },
+    {
+     "term": "box",
+     "def": "коробка"
+    }
+   ],
+   "formulas": [
+    "Sam cannot run."
+   ]
+  },
+  "103": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 5. Читаємо слова з i",
+   "points": [],
+   "terms": [
+    {
+     "term": "pig",
+     "def": "свинка"
+    },
+    {
+     "term": "big",
+     "def": "великий"
+    },
+    {
+     "term": "sit",
+     "def": "сидіти"
+    }
+   ]
+  },
+  "104": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 6. Читаємо слова з e",
+   "points": [],
+   "terms": [
+    {
+     "term": "ten",
+     "def": "десять"
+    },
+    {
+     "term": "red",
+     "def": "червоний"
+    },
+    {
+     "term": "pen",
+     "def": "ручка"
+    }
+   ]
+  },
+  "105": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 7. Story time",
+   "points": [],
+   "terms": [
+    {
+     "term": "doll",
+     "def": "лялька"
+    },
+    {
+     "term": "queen",
+     "def": "королева"
+    }
+   ],
+   "formulas": [
+    "She is my friend."
+   ]
+  },
+  "106": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 7. ABC Zoo",
+   "points": [],
+   "terms": [
+    {
+     "term": "zoo",
+     "def": "зоопарк"
+    },
+    {
+     "term": "many",
+     "def": "багато"
+    },
+    {
+     "term": "look",
+     "def": "дивись"
+    }
+   ],
+   "formulas": [
+    "This is a zebra."
+   ]
+  },
+  "107": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 8. Revision",
+   "points": [
+    "Повторюємо, що ми вміємо робити."
+   ]
+  },
+  "108": {
+   "kind": "exercises",
+   "title": "Unit 8. Lesson 8. Happy or sad?",
+   "points": [],
+   "terms": [
+    {
+     "term": "happy",
+     "def": "щасливий"
+    },
+    {
+     "term": "sad",
+     "def": "сумний"
+    },
+    {
+     "term": "today",
+     "def": "сьогодні"
+    }
+   ],
+   "formulas": [
+    "Ann is happy today."
+   ]
+  },
+  "109": {
+   "kind": "index",
+   "title": "Picture dictionary. Units 1–2",
+   "points": [],
+   "terms": [
+    {
+     "term": "pen",
+     "def": "ручка"
+    },
+    {
+     "term": "table",
+     "def": "стіл"
+    }
+   ]
+  },
+  "110": {
+   "kind": "index",
+   "title": "Picture dictionary. Units 3–4",
+   "points": [],
+   "terms": [
+    {
+     "term": "sister",
+     "def": "сестра"
+    },
+    {
+     "term": "kite",
+     "def": "повітряний змій"
+    }
+   ]
+  },
+  "111": {
+   "kind": "index",
+   "title": "Picture dictionary. Unit 5",
+   "points": [],
+   "terms": [
+    {
+     "term": "sheep",
+     "def": "вівця"
+    },
+    {
+     "term": "Christmas tree",
+     "def": "різдвяна ялинка"
+    }
+   ]
+  },
+  "112": {
+   "kind": "index",
+   "title": "Picture dictionary. Units 6–7",
+   "points": [],
+   "terms": [
+    {
+     "term": "apple",
+     "def": "яблуко"
+    },
+    {
+     "term": "cheese",
+     "def": "сир"
+    }
+   ]
+  },
+  "113": {
+   "kind": "index",
+   "title": "Picture dictionary. Units 7–8",
+   "points": [],
+   "terms": [
+    {
+     "term": "egg",
+     "def": "яйце"
+    },
+    {
+     "term": "bee",
+     "def": "бджола"
+    }
+   ]
+  },
+  "114": {
+   "kind": "intro",
+   "title": "Навчальне видання",
+   "points": []
+  },
+  "115": {
+   "kind": "image",
+   "title": "Літери та звуки (форзац)",
+   "points": []
+  }
+ }
+}
